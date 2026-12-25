@@ -154,10 +154,10 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     ),
     [NAV] = LAYOUT(
         SW_WIN,  XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                                               XXXXXXX,  XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,
-        SW_APP,  XXXXXXX, U_CTAB,  XXXXXXX, U_REF,   U_NTAB,                                                XXXXXXX,   KC_GRV, XXXXXXX, XXXXXXX, KC_LBRC, KC_RBRC,
-        SW_LANG, KC_LCTL, KC_LALT, KC_LGUI, KC_LSFT, XXXXXXX,                                               KC_LEFT,  KC_DOWN, KC_UP,   KC_RGHT, XXXXXXX, XXXXXXX,
-        XXXXXXX, U_UND,   U_CUT,   U_CPY,   U_PST,   XXXXXXX,                                               KC_HOME,  KC_PGDN, KC_PGUP, KC_END,  KC_BSLS, XXXXXXX,
-                                            XXXXXXX, _______, XXXXXXX,                             CW_TOGG, KC_BSPC,  KC_CAPS
+        SW_APP,  XXXXXXX, U_CTAB,  XXXXXXX, U_REF,   U_NTAB,                                                XXXXXXX,  XXXXXXX, XXXXXXX, XXXXXXX, KC_LBRC, KC_RBRC,
+        SW_LANG, KC_LCTL, KC_LALT, KC_LGUI, KC_LSFT, XXXXXXX,                                               KC_LEFT,  KC_DOWN, KC_UP,   KC_RGHT, XXXXXXX, KC_CAPS,
+        XXXXXXX, U_UND,   U_CUT,   U_CPY,   U_PST,   XXXXXXX,                                               KC_HOME,  KC_PGDN, KC_PGUP, KC_END,  KC_BSLS, CW_TOGG,
+                                            XXXXXXX, _______, XXXXXXX,                             _______, _______,  _______
     ),
     [NUMPAD] = LAYOUT(
         XXXXXXX,  XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                                               XXXXXXX,  XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, _______,
@@ -176,9 +176,9 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     [HOLD_ESC] = LAYOUT(
         KEY_ANALYZER_RESET_KEY, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, KEY_ANALYZER_DUMP_KEY,                   XXXXXXX, KC_BRMD, KC_BRMU, XXXXXXX, XXXXXXX, XXXXXXX,
         XXXXXXX, XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,                                            KC_MPRV, KC_VOLD, KC_VOLU, KC_MNXT, KC_MPLY, KC_MUTE,
-        _______, KC_LCTL,  KC_LALT,  KC_LGUI,  KC_LSFT,  XXXXXXX,                                            KC_LEFT, KC_DOWN, KC_UP,   KC_RGHT, XXXXXXX, XXXXXXX,
-        XXXXXXX, XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,                                            KC_HOME, KC_PGDN, KC_PGUP, KC_END,  XXXXXXX, XXXXXXX,
-                                               XXXXXXX,  XXXXXXX,  XXXXXXX,                         CW_TOGG, KC_BSPC,  KC_CAPS
+        _______, KC_LCTL,  KC_LALT,  KC_LGUI,  KC_LSFT,  XXXXXXX,                                            KC_LEFT, KC_DOWN, KC_UP,   KC_RGHT, XXXXXXX, KC_CAPS,
+        XXXXXXX, XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,                                            KC_HOME, KC_PGDN, KC_PGUP, KC_END,  XXXXXXX, CW_TOGG,
+                                               XXXXXXX,  XXXXXXX,  XXXXXXX,                         _______, _______,  KC_CAPS
     ),
 };
 
